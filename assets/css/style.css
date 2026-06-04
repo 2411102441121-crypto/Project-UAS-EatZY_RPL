@@ -1,0 +1,293 @@
+/* 1. Import font Poppins dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* 2. Terapkan ke seluruh halaman web */
+body, html {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+/* 3. Atur spesifik untuk Logo EatZY agar tebal maksimal */
+.logo, .navbar-brand.logo, .sidebar .fs-4, .sidebar .fw-bold {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+}
+
+/* 4. Atur untuk Judul Utama Halaman (seperti Resep Favoritku, Profil Saya, Kelola Resep) */
+h1, h2, h3, .title-main, h1.fw-bold {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 700 !important; /* Membuat judul menjadi bold aesthetic */
+    color: #1a2e1b; /* Menyelaraskan dengan warna hijau gelap khas EatZY */
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f8f5ef;
+    color:#1e1e1e;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:white;
+    padding:20px 0;
+    border-bottom:1px solid #eee;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+    color:#2f5d2f;
+}
+
+/* SEARCH */
+
+.search-nav{
+    width:450px;
+    background:#f3f3f3;
+    padding:12px 20px;
+    border-radius:50px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.search-nav i{
+    color:#888;
+}
+
+.search-nav input{
+    border:none;
+    outline:none;
+    background:none;
+    width:100%;
+}
+
+.nav-icon{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.nav-icon i{
+    font-size:20px;
+    color:#444;
+}
+
+.nav-icon img{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    border:2px solid #2f5d2f;
+}
+
+/* CATEGORY */
+
+.category-wrapper{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.category{
+    border:none;
+    background:#ececec;
+    padding:10px 22px;
+    border-radius:50px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.category:hover{
+    background:#8d4e16;
+    color:white;
+}
+
+.active-cat{
+    background:#8d4e16;
+    color:white;
+}
+
+/* TITLE */
+
+.title-main{
+    font-size:52px;
+    font-weight:700;
+    color:#1f1f1f;
+}
+
+.subtitle{
+    color:#777;
+    margin-top:10px;
+}
+
+/* CARD */
+
+.recipe-card{
+    background:white;
+    border-radius:22px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 5px 25px rgba(0,0,0,0.08);
+}
+
+.recipe-card:hover{
+    transform:translateY(-10px);
+}
+
+.recipe-img-wrapper{
+    position:relative;
+}
+
+.recipe-img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+/* LOVE BUTTON */
+
+.love-btn{
+    position:absolute;
+    top:15px;
+    right:15px;
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+.love-btn i{
+    color:#8d4e16;
+}
+
+/* BADGE */
+
+.recipe-badge{
+    position:absolute;
+    bottom:15px;
+    left:15px;
+    background:#4d7c4d;
+    color:white;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:500;
+}
+
+/* CONTENT */
+
+.recipe-content{
+    padding:22px;
+}
+
+.recipe-content h3{
+    font-size:30px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.recipe-info{
+    display:flex;
+    gap:20px;
+    color:#777;
+    margin-top:15px;
+}
+
+.recipe-info i{
+    color:#2f5d2f;
+}
+
+/* BUTTON */
+
+.detail-btn{
+    margin-top:20px;
+    display:inline-block;
+    background:#2f5d2f;
+    color:white;
+    padding:12px 22px;
+    border-radius:14px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.detail-btn:hover{
+    background:#244924;
+}
+
+/* CTA */
+
+.cta-box{
+    margin-top:40px;
+    background:linear-gradient(
+        135deg,
+        #2f5d2f,
+        #3f7d3f
+    );
+
+    padding:45px;
+    border-radius:28px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    color:white;
+}
+
+.cta-box h3{
+    font-size:35px;
+    font-weight:700;
+}
+
+.cta-box p{
+    opacity:0.8;
+}
+
+.cta-btn{
+    background:#b8ff8d;
+    color:#1f1f1f;
+    padding:15px 28px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.cta-btn:hover{
+    background:white;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.search-nav{
+    width:100%;
+}
+
+.navbar .container{
+    flex-direction:column;
+    gap:20px;
+}
+
+.title-main{
+    font-size:38px;
+}
+
+.cta-box{
+    flex-direction:column;
+    gap:20px;
+    text-align:center;
+}
+
+}
