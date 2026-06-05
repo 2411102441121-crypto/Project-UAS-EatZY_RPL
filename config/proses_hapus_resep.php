@@ -14,6 +14,7 @@ include 'koneksi.php';
 if (isset($_GET['id_resep'])) {
     
     // Amankan ID resep dari SQL Injection
+    /** @var mysqli $conn */
     $id_resep = mysqli_real_escape_string($conn, $_GET['id_resep']);
 
     // 1. Ambil nama file gambar resep terlebih dahulu sebelum datanya dihapus
